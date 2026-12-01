@@ -202,10 +202,10 @@ Enums
         (``-904``) 
         Possible flooding by peer was detected in this HTTP/2 session.
         Flooding is measured by how many PING and SETTINGS frames with
-        ACK flag set are queued for transmission.  These frames are
-        response for the peer initiated frames, and peer can cause memory
-        exhaustion on server side to send these frames forever and does
-        not read network.
+        ACK flag set are queued for transmission, and the size of the
+        outbound queue.  These frames are response for the peer initiated
+        frames, and peer can cause memory exhaustion on server side to
+        send these frames forever and does not read network.
     .. enum:: NGHTTP2_ERR_TOO_MANY_CONTINUATIONS
 
         (``-905``) 
